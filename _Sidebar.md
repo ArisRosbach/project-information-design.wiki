@@ -5,7 +5,7 @@
 ## Project 🐟
 * [Brainstorm](https://github.com/ArisRosbach/project-information-design/wiki/Brainstorm)
 * [Idee](https://github.com/ArisRosbach/project-information-design/wiki/Idee)
-* [Content](https://github.com/ArisRosbach/project-information-design/wiki/Content)
+* [Teksten](https://github.com/ArisRosbach/project-information-design/wiki/Teksten)
 * [Concept](https://github.com/ArisRosbach/project-information-design/wiki/Concept)
 
 ## Data visualisaties 📊
