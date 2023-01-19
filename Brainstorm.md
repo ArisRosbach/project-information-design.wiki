@@ -27,7 +27,7 @@ Daarnaast hebben we ook een gezamenlijk [Pinterest bord](https://pin.it/4B0JYiU)
 We zijn kort gaan nadenken wat elke doelgroep interessant zou vinden. En zijn we vervolgens HKJ’s gaan verzinnen, zodat we zelf ook een beetje duidelijk hebben wat we nu willen overbrengen.
 
 <p align="center">
-  <img width="70%" src="https://user-images.githubusercontent.com/94171125/213479247-856bda1e-59d2-4309-ac7f-0e73626ca798.png" />
+  <img width="40%" src="https://user-images.githubusercontent.com/94171125/213479247-856bda1e-59d2-4309-ac7f-0e73626ca798.png" />
 </p>
 
 Uiteindelijk zijn we allerlei verschillende ideeën gaan opschrijven en uitbeelden. Totaal kwamen we op 3 interessant concepten die we verder zijn gaan uitwerken en gaan voorleggen bij de opdrachtgever SOMO.
