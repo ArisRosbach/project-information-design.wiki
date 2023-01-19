@@ -1,0 +1,25 @@
+# Inhoudsopgave 📖 
+* [Home](https://github.com/ArisRosbach/project-information-design/wiki)
+* [Installatie](https://github.com/ArisRosbach/project-information-design/wiki/Installatie)
+
+## Project 🐟
+* [Idee](https://github.com/ArisRosbach/project-information-design/wiki/Idee)
+* [Content](https://github.com/ArisRosbach/project-information-design/wiki/Content)
+* [Concept](https://github.com/ArisRosbach/project-information-design/wiki/Concept)
+
+## Data visualisaties 📊
+* [Betrokken landen](https://github.com/ArisRosbach/project-information-design/wiki/Betrokken-landen)
+* [Hoofd investeerders](https://github.com/ArisRosbach/project-information-design/wiki/Hoofd-investeerders)
+* [Verlies Mozambique](https://github.com/ArisRosbach/project-information-design/wiki/Verlies-Mozambique)
+* [Gas velden](https://github.com/ArisRosbach/project-information-design/wiki/Gas-velden)
+
+## Onderzoek 💡
+* [Scroll Snap](https://github.com/ArisRosbach/project-information-design/wiki/Scroll-Snap)
+* [Slide-in](https://github.com/ArisRosbach/project-information-design/wiki/Slide-in)
+* [Tooltip](https://github.com/ArisRosbach/project-information-design/wiki/Tooltip)
+
+## Code ⌨
+* [Benamingen](https://github.com/ArisRosbach/project-information-design/wiki/Benamingen)
+* [Buttons](https://github.com/ArisRosbach/project-information-design/wiki/Buttons)
+* [Lettertype](https://github.com/ArisRosbach/project-information-design/wiki/Lettertype)
+* [Overige bronnen](https://github.com/ArisRosbach/project-information-design/wiki/Overige-bronnen)
