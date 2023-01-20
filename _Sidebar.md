@@ -16,11 +16,11 @@
 
 ## Onderzoek 💡
 * [Scroll Snap](https://github.com/ArisRosbach/project-information-design/wiki/Scroll-Snap)
+* [Lettertype](https://github.com/ArisRosbach/project-information-design/wiki/Lettertype)
 * [Slide-in](https://github.com/ArisRosbach/project-information-design/wiki/Slide-in)
 * [Wereldbol](https://github.com/ArisRosbach/project-information-design/wiki/Wereldbol)
 
 ## Code ⌨
 * [Benamingen](https://github.com/ArisRosbach/project-information-design/wiki/Benamingen)
 * [Buttons](https://github.com/ArisRosbach/project-information-design/wiki/Nav-buttons)
-* [Lettertype](https://github.com/ArisRosbach/project-information-design/wiki/Lettertype)
 * [Overige bronnen](https://github.com/ArisRosbach/project-information-design/wiki/Overige-bronnen)
