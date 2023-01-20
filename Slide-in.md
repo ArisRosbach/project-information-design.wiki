@@ -44,3 +44,10 @@ De CSS
 
 Door de HTML juist in te delen kun er met de CSS worden aangegeven dat wanneer er over de wrapper wordt gehovert, er een transitie moet gebeuren. Ook geven we aan de dat transitie van links moet komen. <br>
 Met `ease-out` geven we aan dat de afbeelding niet meteen moet verdwijnen wanneer een gebruiker niet meer op de wrapper zit met zijn/haar muis. Dit geeft je als lezer wat meer rust stel dat gebeurd. Wel blijft op deze manier de animatie niet verloren wanneer je er eenmaal een keer langs bent geweest. Kom je als gebruiker later weer terug dan zal de animatie weer gebeuren.
+
+## Bronnen
+* https://alvarotrigo.com/blog/css-animations-scroll/
+* https://codepen.io/Digitango/pen/eRRZaP?editors=1100
+* https://www.w3schools.com/jquery/jquery_slide.asp
+* http://jsfiddle.net/2vLjU/1/
+* https://css-irl.info/css-only-slide-up-caption-hover-effect
