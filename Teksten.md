@@ -10,7 +10,9 @@ We willen het volgende benoemen/uitleggen/samenvatten:
 7. De 3 anti-abuse maatregelen + MLI en wat Mozambique nu toepast
 8. Adviezen tegengaan belastingontwijking
 
-De uitgewerkte teksten vind je in het volgende Google Docs document. Deze teksten zijn ook nog nagekeken door de opdrachtgever zelf. <br>
+De uitgewerkte teksten vind je in het ons [Google Docs document](https://docs.google.com/document/d/1smA9bDn3Fjij_vBYtRPR305cgZAT_Ryl45Su1udFGn4/edit?usp=sharing). Deze teksten zijn ook nog nagekeken door de opdrachtgever zelf. <br>
 Ons doel was om de content tekstueel zo beknopt mogelijk te houden zonder dat de lezer informatie zou missen.
 
-Teksten document: https://docs.google.com/document/d/1smA9bDn3Fjij_vBYtRPR305cgZAT_Ryl45Su1udFGn4/edit?usp=sharing 
+<p align="center">
+  <img width="40%" src="https://user-images.githubusercontent.com/94171125/213653978-7ada6842-72ec-472b-9318-773ce8721105.png" />
+</p>
