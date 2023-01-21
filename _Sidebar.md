@@ -10,7 +10,7 @@
 
 ## Data visualisaties 📊
 * [Betrokken landen](https://github.com/ArisRosbach/project-information-design/wiki/Betrokken-landen)
-* [Hoofd investeerders](https://github.com/ArisRosbach/project-information-design/wiki/Hoofd-investeerders)
+* [Belastingverdragen](https://github.com/ArisRosbach/project-information-design/wiki/Belastingverdragen)
 * [Verlies Mozambique](https://github.com/ArisRosbach/project-information-design/wiki/Verlies-Mozambique)
 * [Gas velden](https://github.com/ArisRosbach/project-information-design/wiki/Gas-velden)
 
