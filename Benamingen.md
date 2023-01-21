@@ -9,6 +9,5 @@ De enige twee die verschillen is het begin scherm: Intro. En het eind scherm: En
 
 Visueel ziet het er als volgt uit:
 <p align="center">
-  <img width="40%" src="https://user-images.githubusercontent.com/94171125/213868912-e9bf5b25-ad35-422c-838e-bdb496e9c2db.png" />
+  <img width="40%" src="https://user-images.githubusercontent.com/94171125/213869051-8554dadb-c69d-4cea-b947-fa0dc69532d5.png" />
 </p>
-
