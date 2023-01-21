@@ -74,3 +74,8 @@ We maken gebruik van CSS classes met dubbele `background-image` omdat dit projec
 
 In de Javascript wordt eerst voor de `page2ver` pagina de classes terug gezet naar de originele classes. Dit zorgt ervoor dat de buttons meerdere malen aangeklikt kunnen worden. Vervolgens wordt de `id` van de aangeklikte button vergeleken. Wanneer deze met 1 van de if statements overeenkomt wordt de bijbehorende class aan de pagina toegevoegd. <br>
 Op deze manier kan de gebruiker filteren op de gemaakte datavisualisatie.
+
+### Bronnen
+* https://stackoverflow.com/questions/30299693/js-remove-all-classes-from-element
+* https://www.w3schools.com/css/css3_backgrounds.asp
+* https://www.w3schools.com/jsref/prop_img_src.asp
