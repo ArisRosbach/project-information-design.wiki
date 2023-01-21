@@ -22,5 +22,5 @@
 
 ## Code ⌨
 * [Benamingen](https://github.com/ArisRosbach/project-information-design/wiki/Benamingen)
-* [Buttons](https://github.com/ArisRosbach/project-information-design/wiki/Nav-buttons)
+* [Buttons](https://github.com/ArisRosbach/project-information-design/wiki/Buttons)
 * [Overige bronnen](https://github.com/ArisRosbach/project-information-design/wiki/Overige-bronnen)
