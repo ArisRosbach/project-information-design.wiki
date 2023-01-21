@@ -9,8 +9,15 @@ Uiteindelijk hebben we besloten om deze grafiek toch niet weer te geven en deze 
 | Country | Signature date | Effective from |
 | --- | --- | --- |
 | Portugal | 1993 | 2010 |
-| Portugal | 1993 | 2010 |
-| Portugal | 1993 | 2010 |
+| Mauritius | 1997 | 1999 |
+| Italy | 1998 | 2005 |
+| United Arab Emirates | 2003 | 2005 |
+| South Africa | 2007 | 2009 |
+| Botswana | 2009 | Not yet in force |
+| Macao | 2007 | 2011 |
+| India | 2010 | 2012 |
+| Ethiopia | 2017 | Not yet in force |
+| Vietnam | 2010 | 2012 |
 
 ### Grafiek
 Uit die de data is de volgende grafiek gekomen:
