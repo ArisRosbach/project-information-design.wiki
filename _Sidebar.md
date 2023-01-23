@@ -12,7 +12,6 @@
 * [Betrokken landen](https://github.com/ArisRosbach/project-information-design/wiki/Betrokken-landen)
 * [Belastingverdragen](https://github.com/ArisRosbach/project-information-design/wiki/Belastingverdragen)
 * [Verlies Mozambique](https://github.com/ArisRosbach/project-information-design/wiki/Verlies-Mozambique)
-* [Gas velden](https://github.com/ArisRosbach/project-information-design/wiki/Gas-velden)
 
 ## Onderzoek 💡
 * [Scroll Snap](https://github.com/ArisRosbach/project-information-design/wiki/Scroll-Snap)
