@@ -26,6 +26,8 @@ Je kan dus van links naar rechts scrollen maar ook van boven naar onderen.
 6. Hoeveel Mozambique misloopt
 7. Meer toelichting over het gas
 8. De 3 anti-abuse maatregelen en welke Mozambique nu gebruikt
+
+### Links naar rechts 2
 9. Adviezen tegengaan belastingontwijking 
 
 Om de inhoud wat te verduidelijken wilden we eerst een personage maken die de moeilijke vragen stelt → a.d.h. daarvan kreeg je als gebruiker een antwoord. Maar omdat we nu meer een verhaal vertellen hebben we dit idee toch geschrapt.
