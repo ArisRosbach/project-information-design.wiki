@@ -1,6 +1,8 @@
 Welkom op de Wiki van onze Repository voor het project Information Design binnen de Minor Information Design van CMD. 
 
-_Hier komt een afbeelding van eindproduct_
+<p align="center">
+  <img width="90%" src="https://github.com/ArisRosbach/project-information-design/blob/main/images/HorizontaalEind.png" />
+</p>
 
 ## Wat ga je hier vinden
 Dit project bevat een site die uitleg en inzicht geeft over de belastingontwijking binnen het land Mozambique. <br>
