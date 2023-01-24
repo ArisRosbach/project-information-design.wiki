@@ -11,6 +11,7 @@
 ## Data visualisaties 📊
 * [Betrokken landen](https://github.com/ArisRosbach/project-information-design/wiki/Betrokken-landen)
 * [Belastingverdragen](https://github.com/ArisRosbach/project-information-design/wiki/Belastingverdragen)
+* [Investeringen in Mozambique](https://github.com/ArisRosbach/project-information-design/wiki/Investeringen-in-Mozambique)
 * [Verlies Mozambique](https://github.com/ArisRosbach/project-information-design/wiki/Verlies-Mozambique)
 
 ## Onderzoek 💡
